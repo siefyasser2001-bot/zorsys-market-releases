@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ZorSys — تحميل برنامج الكاشير</title>
+<meta name="description" content="ZorSys — كاشير سوبر ماركت لإدارة البيع والمخزون والحسابات على ويندوز." />
+<link rel="icon" type="image/png" href="./assets/mark.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --ink: #15302B;
+    --ink-2: #5A6D68;
+    --green: #1E9C63;
+    --green-dark: #123A2B;
+    --line: #E1E8E6;
+    --bg: #F1F5F4;
+    --card: #FFFFFF;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Tajawal', 'Segoe UI', Tahoma, sans-serif;
+    line-height: 1.7;
+  }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+
+  header {
+    background: var(--green-dark);
+    color: #E8F4EC;
+    padding: 18px 0;
+  }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .brand img { width: 44px; height: 44px; object-fit: contain; border-radius: 10px; background: #fff; padding: 4px; }
+  .brand-name { font-weight: 800; font-size: 22px; color: #fff; letter-spacing: .3px; }
+  .brand-sub { font-size: 12.5px; color: #A9CBB8; margin-top: -4px; }
+
+  main { padding: 44px 0 8px; }
+
+  .hero {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 34px 32px 30px;
+    text-align: center;
+    box-shadow: 0 1px 2px rgba(18, 58, 43, .05);
+  }
+  .tag {
+    display: inline-block;
+    background: #EDF8F2;
+    color: #14684A;
+    border: 1px solid #CFE9DB;
+    border-radius: 999px;
+    padding: 3px 14px;
+    font-size: 12.5px;
+    font-weight: 700;
+  }
+  h1 { font-size: 30px; line-height: 1.45; margin: 14px 0 6px; font-weight: 800; }
+  .lede { color: var(--ink-2); font-size: 15px; margin: 0 auto 24px; max-width: 560px; }
+
+  .download {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: var(--green);
+    color: #fff;
+    text-decoration: none;
+    font-family: inherit;
+    font-size: 18px;
+    font-weight: 700;
+    padding: 15px 44px;
+    border-radius: 14px;
+    border: 0;
+    cursor: pointer;
+    transition: background .15s ease;
+  }
+  .download:hover { background: #188b57; }
+  .download svg { width: 22px; height: 22px; }
+
+  .meta {
+    display: flex;
+    justify-content: center;
+    gap: 26px;
+    margin: 18px 0 0;
+    color: var(--ink-2);
+    font-size: 13px;
+    flex-wrap: wrap;
+  }
+  .meta b { color: var(--ink); font-weight: 700; }
+
+  .note {
+    margin: 22px auto 0;
+    max-width: 620px;
+    font-size: 12.5px;
+    color: var(--ink-2);
+    background: #F7FAF9;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 10px 14px;
+  }
+
+  .shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 22px 0 0; }
+  .shots figure { margin: 0; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 8px; }
+  .shots img { width: 100%; height: 400px; object-fit: contain; object-position: top center; display: block; border-radius: 10px; background: #F4F8F6; }
+
+  footer { text-align: center; color: var(--ink-2); font-size: 12.5px; padding: 30px 0 40px; }
+
+  @media (max-width: 860px) {
+    .shots { grid-template-columns: 1fr; }
+    h1 { font-size: 24px; }
+  }
+</style>
+</head>
+<body>
+  <header>
+    <div class="wrap brand">
+      <img src="./assets/mark.png" alt="ZorSys" />
+      <div>
+        <div class="brand-name">ZorSys</div>
+        <div class="brand-sub">كاشير سوبر ماركت</div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <span class="tag">نسخة تجريبية</span>
+      <h1>كاشير سوبر ماركت لإدارة البيع والمخزون والحسابات</h1>
+      <p class="lede">برنامج ويندوز يعمل على جهاز المحل بدون إنترنت. البيانات تُحفظ على الجهاز، والفواتير والورديات والتقارير كلها في مكان واحد.</p>
+
+      <a class="download" href="https://github.com/siefyasser2001-bot/zorsys-market-releases/releases/latest">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 3v12" /><path d="M7 11l5 5 5-5" /><path d="M4 20h16" />
+        </svg>
+        تحميل للويندوز
+      </a>
+
+      <div class="meta">
+        <span>الإصدار <b>1.0.37</b></span>
+        <span>الحجم <b>108 ميجابايت</b></span>
+        <span>تاريخ النشر <b>31 ديسمبر 2026</b></span>
+      </div>
+
+      <p class="note">نسخة تجريبية: الحساب السحابي والمزامنة بين الأجهزة لم تُربط بعد. البرنامج يعمل كاملًا على الجهاز، والبيانات تُحفظ عليه.</p>
+    </section>
+
+    <section class="shots">
+      <figure><img src="./assets/shot-login.png" alt="الدخول بحساب المحل" /></figure>
+      <figure><img src="./assets/shot-signup.png" alt="إنشاء حساب جديد للمحل" /></figure>
+      <figure><img src="./assets/shot-license.png" alt="طلب تشغيل البرنامج" /></figure>
+    </section>
+  </main>
+
+  <footer>ZorSys · كاشير سوبر ماركت</footer>
+</body>
+</html>
